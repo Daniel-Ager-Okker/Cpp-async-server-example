@@ -1,0 +1,7 @@
+#!/bin/bash
+set -e
+
+systemctl stop cpp-server || true
+systemctl disable cpp-server || true
+
+exit 0

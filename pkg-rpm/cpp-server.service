@@ -1,0 +1,18 @@
+[Unit]
+Description=Async C++ server example
+After=network.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+Restart=always
+RestartSec=10
+User=nobody
+Group=nogroup
+ExecStart=/usr/lib/systemd/system/cpp-server
+StandardOutput=syslog
+StandardError=syslog
+SyslogIdentifier=cpp-server
+
+[Install]
+WantedBy=multi-user.target

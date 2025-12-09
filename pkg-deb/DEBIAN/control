@@ -1,0 +1,7 @@
+Package: cpp-server
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Aguirre Cabrera Daniel <agirrekabrera.daniel@bk.ru>
+Description: Async C++ server example

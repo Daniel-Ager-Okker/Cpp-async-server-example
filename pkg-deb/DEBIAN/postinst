@@ -1,0 +1,10 @@
+#!/bin/bash
+set -e
+
+systemctl daemon-reload
+
+systemctl enable cpp-server
+
+systemctl start cpp-server
+
+exit 0
